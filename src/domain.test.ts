@@ -181,7 +181,7 @@ describe('local progress storage', () => {
 
   it('sanitizes malformed stored progress instead of crashing', () => {
     const payloads = [
-      '{"version":1,"nickname":"a","avatar":"x","xp":0,"completed":[],"stars":7,"words":{},"settings":{}}',
+      '{"version":1,"nickname":"a","avatar":"x","xp":0,"completed":[],"stars":null,"words":{},"settings":{}}',
       '{"version":1,"xp":0,"completed":[],"stars":7,"words":{},"settings":{}}',
       '{"version":1,"xp":0,"completed":"all","stars":{},"words":[],"settings":"nope"}',
       '{"version":1,"xp":-5,"completed":["home-01","home-01",5],"stars":{"home-01":99,"home-02":-3},'
@@ -201,7 +201,7 @@ describe('local progress storage', () => {
         expect(Number.isInteger(entry.mastery) && entry.mastery >= 0 && entry.mastery <= 5).toBe(true);
         expect(Number.isFinite(entry.dueAt)).toBe(true);
       }
-      for (const value of Object.values(loaded.settings)) expect(typeof value === 'boolean').toBe(true);
+      for (const value of Object.values(loaded.settings)) expect(typeof value).toBe('boolean');
     }
   });
 });
