@@ -836,10 +836,10 @@
   },
   {
     "id": "work-03-01",
-    "german": "Termin",
-    "arabic": "موعد",
+    "german": "Geburtstag",
+    "arabic": "عيد ميلاد",
     "article": "der",
-    "icon": "📅",
+    "icon": "🎂",
     "world": "work"
   },
   {
@@ -1198,10 +1198,10 @@
   },
   {
     "id": "health-05-03",
-    "german": "Wasser",
-    "arabic": "ماء",
-    "article": "das",
-    "icon": "💧",
+    "german": "Salbe",
+    "arabic": "مرهم",
+    "article": "die",
+    "icon": "🧴",
     "world": "health"
   },
   {
@@ -1646,10 +1646,10 @@
   },
   {
     "id": "work-07-04",
-    "german": "Pause",
-    "arabic": "استراحة",
-    "article": "die",
-    "icon": "☕",
+    "german": "Kollege",
+    "arabic": "زميل",
+    "article": "der",
+    "icon": "👨‍💼",
     "world": "work"
   },
   {
