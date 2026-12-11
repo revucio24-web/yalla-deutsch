@@ -301,6 +301,126 @@ laufen|يركض||👟
 spielen|يلعب||🎲
 fit|لائق بدنيًا||💪
 """),
+    ("home", "Im Garten", "في الحديقة", """
+Garten|حديقة|der|🌳
+Blume|زهرة|die|🌸
+Baum|شجرة|der|🌲
+Gras|عشب|das|🌱
+Gießkanne|إبريق سقي|die|🚿
+gießen|يسقي||💧
+"""),
+    ("market", "Auf dem Wochenmarkt", "في السوق الأسبوعي", """
+Markt|سوق|der|🏪
+Stand|بسطة|der|⛺
+Händler|بائع|der|🧑‍🌾
+frisch|طازج||🥬
+Korb|سلّة|der|🧺
+probieren|يتذوّق||😋
+"""),
+    ("traffic", "Im Taxi", "في سيارة الأجرة", """
+Taxifahrer|سائق أجرة|der|🚕
+Fahrt|مشوار|die|🛣️
+Ziel|وجهة|das|🎯
+Koffer|حقيبة سفر|der|🧳
+Trinkgeld|بقشيش|das|💰
+anhalten|يتوقف||✋
+"""),
+    ("work", "Bewerbungsgespräch", "مقابلة العمل", """
+Erfahrung|خبرة|die|⭐
+Gehalt|راتب|das|💶
+Team|فريق|das|👥
+bewerben|يتقدّم لوظيفة||📝
+freundlich|ودود||😊
+Unterlagen|مستندات|die|📁
+"""),
+    ("health", "Beim Zahnarzt", "عند طبيب الأسنان", """
+Zahn|سن|der|🦷
+Zahnarzt|طبيب أسنان|der|🧑‍⚕️
+Zahnschmerzen|ألم الأسنان|die|😖
+Zahnbürste|فرشاة أسنان|die|🪥
+Zahnpasta|معجون أسنان|die|🧴
+Zunge|لسان|die|👅
+"""),
+    ("home", "Kochen in der Küche", "الطبخ في المطبخ", """
+Küche|مطبخ|die|🍳
+Herd|موقد|der|🔥
+Topf|قدر|der|🍲
+Messer|سكين|das|🔪
+kochen|يطبخ||👩‍🍳
+lecker|لذيذ||😋
+"""),
+    ("market", "Kleidung kaufen", "شراء الملابس", """
+Jacke|سترة|die|🧥
+Hose|بنطال|die|👖
+Hemd|قميص|das|👔
+Schuhe|حذاء|die|👞
+anprobieren|يجرّب||🪞
+Größe|مقاس|die|📏
+"""),
+    ("traffic", "Zu Fuß in der Stadt", "المشي في المدينة", """
+Fußgänger|مشاة|der|🚶
+Zebrastreifen|معبر مشاة|der|🦓
+Bürgersteig|رصيف|der|🛣️
+überqueren|يعبر||↔️
+vorsichtig|حذر||⚠️
+spazieren|يتنزه||🌳
+"""),
+    ("work", "Im Meeting", "في الاجتماع", """
+Meeting|اجتماع|das|🗣️
+Tagesordnung|جدول الأعمال|die|📋
+Vorschlag|اقتراح|der|💡
+zustimmen|يوافق||👍
+diskutieren|يناقش||💬
+Ergebnis|نتيجة|das|✅
+"""),
+    ("health", "Krank sein", "المرض", """
+krank|مريض||🤒
+Decke|بطانية|die|🛏️
+Honig|عسل|der|🍯
+ausruhen|يستريح||😴
+besser|أفضل||📈
+Thermometer|ميزان حرارة|das|🌡️
+"""),
+    ("home", "Sauber machen", "التنظيف", """
+sauber|نظيف||✨
+putzen|ينظّف||🧽
+Besen|مكنسة|der|🧹
+Seife|صابون|die|🧼
+Wäsche|غسيل|die|👕
+waschen|يغسل||🫧
+"""),
+    ("market", "Im Café", "في المقهى", """
+Café|مقهى|das|☕
+Torte|تورتة|die|🎂
+Limonade|ليموناضة|die|🥤
+Kellner|نادل|der|🤵
+sitzen|يجلس||🪑
+gemütlich|مريح||😌
+"""),
+    ("traffic", "Am Flughafen", "في المطار", """
+Flughafen|مطار|der|✈️
+Flug|رحلة جوية|der|🛫
+Pass|جواز سفر|der|🛂
+Gepäck|أمتعة|das|🧳
+Abflug|إقلاع|der|🛩️
+einchecken|يسجّل الوصول||🎫
+"""),
+    ("work", "Urlaub und Feiertage", "العطلة والأعياد", """
+Urlaub|إجازة|der|🏖️
+Feiertag|عطلة رسمية|der|🎉
+frei|حر||🆓
+reisen|يسافر||✈️
+Strand|شاطئ|der|🏝️
+erholen|يستريح||😌
+"""),
+    ("health", "Im Notfall", "في حالة الطوارئ", """
+Notfall|حالة طارئة|der|🚨
+Krankenwagen|سيارة إسعاف|der|🚑
+Krankenhaus|مستشفى|das|🏥
+Unfall|حادث|der|💥
+rufen|يتصل||📞
+schnell|سريع||🏃
+"""),
 ]
 
 # Sentence building, gap filling, and dialogue content is authored per mission.
@@ -321,7 +441,7 @@ EXAMPLES = [
     ("Gehen Sie zur Ampel.", "اذهب إلى إشارة المرور.", "Gehen Sie zur ___.", "Ampel", "Wo ist der Ausgang?", "أين المخرج؟", "Geradeaus und dann links."),
     ("Der Zug hat Verspätung.", "القطار متأخر.", "Der Zug hat ___.", "Verspätung", "Wann fährt der Zug?", "متى ينطلق القطار؟", "In zehn Minuten."),
     ("Ich arbeite im Büro.", "أعمل في المكتب.", "Ich arbeite im ___.", "Büro", "Wo arbeiten Sie?", "أين تعمل؟", "In einem Büro."),
-    ("Ich schreibe eine E-Mail.", "أكتب بريداً إلكترونياً.", "Ich schreibe eine ___.", "E-Mail", "Ist der Computer frei?", "هل الحاسوب متاح؟", "Ja, bitte."),
+    ("Ich schreibe eine E-Mail.", "أكتب بريداً إلكترونياً.", "Ich schreibe eine ___." , "E-Mail", "Ist der Computer frei?", "هل الحاسوب متاح؟", "Ja, bitte."),
     ("Der Termin ist am Montag.", "الموعد يوم الاثنين.", "Der ___ ist am Montag.", "Termin", "Wann haben wir Pause?", "متى الاستراحة؟", "Um zwölf Uhr."),
     ("Ich habe einen Lebenslauf.", "لدي سيرة ذاتية.", "Ich habe einen ___.", "Lebenslauf", "Suchen Sie eine Stelle?", "هل تبحث عن وظيفة؟", "Ja, ich bewerbe mich."),
     ("Ich habe eine Frage zum Projekt.", "لدي سؤال عن المشروع.", "Ich habe eine ___ zum Projekt.", "Frage", "Haben Sie die Aufgabe verstanden?", "هل فهمت المهمة؟", "Ja, danke."),
@@ -329,7 +449,7 @@ EXAMPLES = [
     ("Mein Bauch tut weh.", "بطني يؤلمني.", "Mein ___ tut weh.", "Bauch", "Wo haben Sie Schmerzen?", "أين تشعر بالألم؟", "Im Bauch."),
     ("Ich brauche einen Termin beim Arzt.", "أحتاج إلى موعد عند الطبيب.", "Ich brauche einen ___ beim Arzt.", "Termin", "Haben Sie einen Termin?", "هل لديك موعد؟", "Ja, um zehn Uhr."),
     ("Ich habe Fieber und Husten.", "لدي حمّى وسعال.", "Ich habe ___ und Husten.", "Fieber", "Was fehlt Ihnen?", "ما الذي تعاني منه؟", "Ich habe Fieber."),
-    ("Ich brauche ein Medikament.", "أحتاج إلى دواء.", "Ich brauche ein ___.", "Medikament", "Brauchen Sie Hilfe?", "هل تحتاج إلى مساعدة؟", "Ja, bitte."),
+    ("Ich brauche ein Medikament.", "أحتاج إلى دواء.", "Ich brauche ein ___." , "Medikament", "Brauchen Sie Hilfe?", "هل تحتاج إلى مساعدة؟", "Ja, bitte."),
     ("Heute besucht uns meine Familie.", "تزورنا عائلتي اليوم.", "Meine ___ kommt heute zu Besuch.", "Familie", "Wann kommt deine Familie?", "متى تأتي عائلتك؟", "Sie kommt heute Abend."),
     ("Das Angebot kostet zwei Euro pro Kilo.", "العرض يكلف يوروين للكيلو.", "Das Produkt ist heute im ___.", "Angebot", "Wie möchten Sie bezahlen?", "كيف تريد أن تدفع؟", "Mit Karte, bitte."),
     ("Ich möchte eine direkte Verbindung reservieren.", "أريد حجز رحلة مباشرة.", "Muss ich in Köln ___?", "umsteigen", "Was ist Ihr Reiseziel?", "ما هي وجهة سفرك؟", "Mein Reiseziel ist Berlin."),
@@ -340,6 +460,21 @@ EXAMPLES = [
     ("Ich fahre langsam auf dem Radweg.", "أقود ببطء في مسار الدراجات.", "Ich fahre auf dem ___.", "Radweg", "Fährst du gern Rad?", "هل تحب ركوب الدراجة؟", "Ja, aber ich trage einen Helm."),
     ("Wir fangen pünktlich um acht Uhr an.", "نبدأ في الساعة الثامنة في الوقت المحدد.", "Um vier Uhr ist ___.", "Feierabend", "Wann fängst du heute an?", "متى تبدأ اليوم؟", "Ich fange um acht Uhr an."),
     ("Am Nachmittag spiele ich Fußball.", "ألعب كرة القدم بعد الظهر.", "Im Sommer gehe ich gern ___.", "schwimmen", "Was machst du gern?", "ماذا تحب أن تفعل؟", "Ich spiele gern Fußball."),
+    ("Ich gieße die Blumen im Garten.", "أسقي الزهور في الحديقة.", "Die ___ steht im Garten.", "Blume", "Was machst du im Garten?", "ماذا تفعل في الحديقة؟", "Ich gieße die Blumen."),
+    ("Ich kaufe frisches Gemüse auf dem Markt.", "أشتري خضاراً طازجة من السوق.", "Der ___ verkauft frisches Gemüse.", "Händler", "Ist das Gemüse frisch?", "هل الخضار طازجة؟", "Ja, alles ist frisch."),
+    ("Das Taxi fährt mich zum Bahnhof.", "سيارة الأجرة تأخذني إلى المحطة.", "Der ___ wartet vor dem Haus.", "Taxifahrer", "Wohin fahren Sie?", "إلى أين تذهب؟", "Zum Bahnhof, bitte."),
+    ("Ich habe viel Erfahrung im Team.", "لدي خبرة كبيرة في الفريق.", "Das ___ ist sehr gut.", "Gehalt", "Haben Sie Erfahrung?", "هل لديك خبرة؟", "Ja, fünf Jahre."),
+    ("Ich putze meine Zähne jeden Tag.", "أنظّف أسناني كل يوم.", "Der ___ tut weh.", "Zahn", "Tut der Zahn weh?", "هل يؤلمك السن؟", "Ja, seit gestern."),
+    ("Ich koche heute in der Küche.", "أطبخ اليوم في المطبخ.", "Das Essen ist ___.", "lecker", "Kochst du gern?", "هل تحب الطبخ؟", "Ja, ich koche gern."),
+    ("Ich kaufe eine neue Jacke.", "أشتري سترة جديدة.", "Die ___ passt gut.", "Jacke", "Welche Größe haben Sie?", "ما مقاسك؟", "Ich habe Größe M."),
+    ("Wir gehen zu Fuß in die Stadt.", "نذهب مشياً إلى المدينة.", "Bitte ___ Sie die Straße vorsichtig.", "überqueren", "Gehen wir zu Fuß?", "هل نذهب مشياً؟", "Ja, die Stadt ist nah."),
+    ("Wir diskutieren den Vorschlag im Meeting.", "نناقش الاقتراح في الاجتماع.", "Das ___ ist gut.", "Ergebnis", "Stimmen Sie dem Vorschlag zu?", "هل توافق على الاقتراح؟", "Ja, ich stimme zu."),
+    ("Ich bin krank und bleibe im Bett.", "أنا مريض وأبقى في السرير.", "Mir geht es heute ___.", "besser", "Geht es dir besser?", "هل تشعر بتحسّن؟", "Ja, viel besser, danke."),
+    ("Ich putze heute die Wohnung.", "أنظّف الشقة اليوم.", "Die Wohnung ist ___.", "sauber", "Hilfst du mir beim Putzen?", "هل تساعدني في التنظيف؟", "Ja, ich putze gern."),
+    ("Wir sitzen im Café und trinken Kaffee.", "نجلس في المقهى ونشرب القهوة.", "Das Café ist sehr ___.", "gemütlich", "Was trinken Sie?", "ماذا تشرب؟", "Einen Kaffee, bitte."),
+    ("Mein Flug geht um zehn Uhr.", "رحلتي الجوية تغادر في الساعة العاشرة.", "Der ___ ist um zehn Uhr.", "Abflug", "Haben Sie Ihren Pass?", "هل لديك جواز سفرك؟", "Ja, hier ist mein Pass."),
+    ("Im Urlaub reisen wir ans Meer.", "في الإجازة نسافر إلى البحر.", "Ich habe im Sommer ___.", "Urlaub", "Wann haben Sie Urlaub?", "متى إجازتك؟", "Im Juli, zwei Wochen."),
+    ("Rufen Sie schnell einen Krankenwagen!", "اتصل بسيارة إسعاف بسرعة!", "Das ist ein ___.", "Notfall", "Was ist passiert?", "ماذا حدث؟", "Ein Unfall auf der Straße."),
 ]
 
 LEGACY_OPTION_OVERRIDES = {
@@ -394,8 +529,8 @@ def rotate(options: list[str], shift: int) -> list[str]:
 
 
 def build() -> None:
-    if len(GROUPS) != 35 or len(EXAMPLES) != 35:
-        raise ValueError("Expected exactly 35 authored missions")
+    if len(GROUPS) != 50 or len(EXAMPLES) != 50:
+        raise ValueError("Expected exactly 50 authored missions")
     vocabulary: list[dict] = []
     lessons: list[dict] = []
     lesson_number_by_world: dict[str, int] = {}
@@ -438,10 +573,10 @@ def build() -> None:
             "dialogue": {"prompt": prompt, "promptAr": prompt_ar,
                          "answer": reply, "options": dialogue_options},
         })
-    if len(lesson_number_by_world) != len(WORLDS) or any(count != 7 for count in lesson_number_by_world.values()):
-        raise ValueError("Expected seven missions for every world")
-    if len(vocabulary) != 210 or len({word["id"] for word in vocabulary}) != 210:
-        raise ValueError("Expected 210 unique vocabulary entries")
+    if len(lesson_number_by_world) != len(WORLDS) or any(count != 10 for count in lesson_number_by_world.values()):
+        raise ValueError("Expected ten missions for every world")
+    if len(vocabulary) != 300 or len({word["id"] for word in vocabulary}) != 300:
+        raise ValueError("Expected 300 unique vocabulary entries")
     OUT.mkdir(parents=True, exist_ok=True)
     for filename, data in (("worlds.json", WORLDS), ("vocabulary.json", vocabulary), ("lessons.json", lessons)):
         (OUT / filename).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
