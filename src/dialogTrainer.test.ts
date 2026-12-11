@@ -5,8 +5,8 @@ import {
 } from './dialogTrainer';
 
 describe('Dialogtrainer-Inhalte', () => {
-  it('bietet drei vollständige Alltagssituationen mit verständlichen Antwortoptionen', () => {
-    expect(dialogScenarios.map((scenario) => scenario.id)).toEqual(['cafe', 'bakery', 'supermarket']);
+  it('bietet sieben vollständige Alltagssituationen mit verständlichen Antwortoptionen', () => {
+    expect(dialogScenarios.map((scenario) => scenario.id)).toEqual(['cafe', 'bakery', 'supermarket', 'bahnhof', 'reklamation', 'arzttermin', 'krankmeldung']);
     for (const scenario of dialogScenarios) {
       expect(scenario.turns).toHaveLength(3);
       for (const turn of scenario.turns) {

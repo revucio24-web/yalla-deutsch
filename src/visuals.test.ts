@@ -80,6 +80,10 @@ describe('word illustrations', () => {
       ['cafe', '☕'],
       ['bakery', '🥨'],
       ['supermarket', '🛒'],
+      ['bahnhof', '🚉'],
+      ['reklamation', '🔧'],
+      ['arzttermin', '📞'],
+      ['krankmeldung', '🤒'],
     ]);
   });
 });
