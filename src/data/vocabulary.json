@@ -2435,5 +2435,725 @@
     "article": null,
     "icon": "🏃",
     "world": "health"
+  },
+  {
+    "id": "home-11-01",
+    "german": "Umzug",
+    "arabic": "انتقال",
+    "article": "der",
+    "icon": "📦",
+    "world": "home"
+  },
+  {
+    "id": "home-11-02",
+    "german": "Wohnungssuche",
+    "arabic": "البحث عن شقة",
+    "article": "die",
+    "icon": "🔍",
+    "world": "home"
+  },
+  {
+    "id": "home-11-03",
+    "german": "Miete",
+    "arabic": "إيجار",
+    "article": "die",
+    "icon": "💶",
+    "world": "home"
+  },
+  {
+    "id": "home-11-04",
+    "german": "Kaution",
+    "arabic": "مبلغ التأمين",
+    "article": "die",
+    "icon": "💰",
+    "world": "home"
+  },
+  {
+    "id": "home-11-05",
+    "german": "Vermieter",
+    "arabic": "مالك العقار",
+    "article": "der",
+    "icon": "👨‍💼",
+    "world": "home"
+  },
+  {
+    "id": "home-11-06",
+    "german": "besichtigen",
+    "arabic": "يعاين",
+    "article": null,
+    "icon": "🏠",
+    "world": "home"
+  },
+  {
+    "id": "market-11-01",
+    "german": "Reklamation",
+    "arabic": "شكوى",
+    "article": "die",
+    "icon": "📝",
+    "world": "market"
+  },
+  {
+    "id": "market-11-02",
+    "german": "defekt",
+    "arabic": "معطّل",
+    "article": null,
+    "icon": "🔧",
+    "world": "market"
+  },
+  {
+    "id": "market-11-03",
+    "german": "Kassenbon",
+    "arabic": "إيصال الشراء",
+    "article": "der",
+    "icon": "🧾",
+    "world": "market"
+  },
+  {
+    "id": "market-11-04",
+    "german": "umtauschen",
+    "arabic": "يستبدل",
+    "article": null,
+    "icon": "🔄",
+    "world": "market"
+  },
+  {
+    "id": "market-11-05",
+    "german": "Garantie",
+    "arabic": "ضمان",
+    "article": "die",
+    "icon": "🛡️",
+    "world": "market"
+  },
+  {
+    "id": "market-11-06",
+    "german": "beschädigt",
+    "arabic": "تالف",
+    "article": null,
+    "icon": "⚠️",
+    "world": "market"
+  },
+  {
+    "id": "traffic-11-01",
+    "german": "Entschuldigung",
+    "arabic": "اعتذار",
+    "article": "die",
+    "icon": "🙏",
+    "world": "traffic"
+  },
+  {
+    "id": "traffic-11-02",
+    "german": "verspätet",
+    "arabic": "متأخر",
+    "article": null,
+    "icon": "⏰",
+    "world": "traffic"
+  },
+  {
+    "id": "traffic-11-03",
+    "german": "verpassen",
+    "arabic": "يفوّت",
+    "article": null,
+    "icon": "🏃",
+    "world": "traffic"
+  },
+  {
+    "id": "traffic-11-04",
+    "german": "Gleisänderung",
+    "arabic": "تغيير الرصيف",
+    "article": "die",
+    "icon": "🔀",
+    "world": "traffic"
+  },
+  {
+    "id": "traffic-11-05",
+    "german": "Durchsage",
+    "arabic": "إعلان",
+    "article": "die",
+    "icon": "📢",
+    "world": "traffic"
+  },
+  {
+    "id": "traffic-11-06",
+    "german": "warten",
+    "arabic": "ينتظر",
+    "article": null,
+    "icon": "🕐",
+    "world": "traffic"
+  },
+  {
+    "id": "work-11-01",
+    "german": "Krankmeldung",
+    "arabic": "إبلاغ عن المرض",
+    "article": "die",
+    "icon": "📄",
+    "world": "work"
+  },
+  {
+    "id": "work-11-02",
+    "german": "krankschreiben",
+    "arabic": "يمنح إجازة مرضية",
+    "article": null,
+    "icon": "🩺",
+    "world": "work"
+  },
+  {
+    "id": "work-11-03",
+    "german": "Attest",
+    "arabic": "شهادة طبية",
+    "article": "das",
+    "icon": "📋",
+    "world": "work"
+  },
+  {
+    "id": "work-11-04",
+    "german": "anrufen",
+    "arabic": "يتّصل",
+    "article": null,
+    "icon": "📞",
+    "world": "work"
+  },
+  {
+    "id": "work-11-05",
+    "german": "vertreten",
+    "arabic": "ينوب عن",
+    "article": null,
+    "icon": "🤝",
+    "world": "work"
+  },
+  {
+    "id": "work-11-06",
+    "german": "Bescheid sagen",
+    "arabic": "يُعلم",
+    "article": null,
+    "icon": "💬",
+    "world": "work"
+  },
+  {
+    "id": "health-11-01",
+    "german": "Sprechstunde",
+    "arabic": "ساعات العيادة",
+    "article": "die",
+    "icon": "🕐",
+    "world": "health"
+  },
+  {
+    "id": "health-11-02",
+    "german": "Wartezimmer",
+    "arabic": "غرفة الانتظار",
+    "article": "das",
+    "icon": "🪑",
+    "world": "health"
+  },
+  {
+    "id": "health-11-03",
+    "german": "Anmeldung",
+    "arabic": "الاستقبال",
+    "article": "die",
+    "icon": "🏥",
+    "world": "health"
+  },
+  {
+    "id": "health-11-04",
+    "german": "überweisen",
+    "arabic": "يحوّل إلى طبيب مختص",
+    "article": null,
+    "icon": "➡️",
+    "world": "health"
+  },
+  {
+    "id": "health-11-05",
+    "german": "Facharzt",
+    "arabic": "طبيب مختص",
+    "article": "der",
+    "icon": "🧑‍⚕️",
+    "world": "health"
+  },
+  {
+    "id": "health-11-06",
+    "german": "absagen",
+    "arabic": "يلغي موعداً",
+    "article": null,
+    "icon": "❌",
+    "world": "health"
+  },
+  {
+    "id": "home-12-01",
+    "german": "Nachbar",
+    "arabic": "جار",
+    "article": "der",
+    "icon": "👨",
+    "world": "home"
+  },
+  {
+    "id": "home-12-02",
+    "german": "Lärm",
+    "arabic": "ضجيج",
+    "article": "der",
+    "icon": "🔊",
+    "world": "home"
+  },
+  {
+    "id": "home-12-03",
+    "german": "beschweren",
+    "arabic": "يشتكي",
+    "article": null,
+    "icon": "😠",
+    "world": "home"
+  },
+  {
+    "id": "home-12-04",
+    "german": "laut",
+    "arabic": "بصوت عالٍ",
+    "article": null,
+    "icon": "📢",
+    "world": "home"
+  },
+  {
+    "id": "home-12-05",
+    "german": "Ruhezeit",
+    "arabic": "وقت الهدوء",
+    "article": "die",
+    "icon": "🤫",
+    "world": "home"
+  },
+  {
+    "id": "home-12-06",
+    "german": "Hausordnung",
+    "arabic": "نظام المنزل",
+    "article": "die",
+    "icon": "📋",
+    "world": "home"
+  },
+  {
+    "id": "market-12-01",
+    "german": "Vergleich",
+    "arabic": "مقارنة",
+    "article": "der",
+    "icon": "⚖️",
+    "world": "market"
+  },
+  {
+    "id": "market-12-02",
+    "german": "günstiger",
+    "arabic": "أرخص",
+    "article": null,
+    "icon": "💰",
+    "world": "market"
+  },
+  {
+    "id": "market-12-03",
+    "german": "Sonderangebot",
+    "arabic": "عرض خاص",
+    "article": "das",
+    "icon": "🏷️",
+    "world": "market"
+  },
+  {
+    "id": "market-12-04",
+    "german": "Qualität",
+    "arabic": "جودة",
+    "article": "die",
+    "icon": "⭐",
+    "world": "market"
+  },
+  {
+    "id": "market-12-05",
+    "german": "Menge",
+    "arabic": "كمية",
+    "article": "die",
+    "icon": "📦",
+    "world": "market"
+  },
+  {
+    "id": "market-12-06",
+    "german": "entscheiden",
+    "arabic": "يقرّر",
+    "article": null,
+    "icon": "🤔",
+    "world": "market"
+  },
+  {
+    "id": "traffic-12-01",
+    "german": "Stau",
+    "arabic": "ازدحام مروري",
+    "article": "der",
+    "icon": "🚗",
+    "world": "traffic"
+  },
+  {
+    "id": "traffic-12-02",
+    "german": "Umleitung",
+    "arabic": "تحويلة",
+    "article": "die",
+    "icon": "🔀",
+    "world": "traffic"
+  },
+  {
+    "id": "traffic-12-03",
+    "german": "Baustelle",
+    "arabic": "موقع أعمال الطرق",
+    "article": "die",
+    "icon": "🚧",
+    "world": "traffic"
+  },
+  {
+    "id": "traffic-12-04",
+    "german": "Umweg",
+    "arabic": "طريق بديل",
+    "article": "der",
+    "icon": "↩️",
+    "world": "traffic"
+  },
+  {
+    "id": "traffic-12-05",
+    "german": "stocken",
+    "arabic": "يتباطأ",
+    "article": null,
+    "icon": "🛑",
+    "world": "traffic"
+  },
+  {
+    "id": "traffic-12-06",
+    "german": "Navi",
+    "arabic": "جهاز الملاحة",
+    "article": "das",
+    "icon": "🗺️",
+    "world": "traffic"
+  },
+  {
+    "id": "work-12-01",
+    "german": "Überstunden",
+    "arabic": "ساعات إضافية",
+    "article": "die",
+    "icon": "⏰",
+    "world": "work"
+  },
+  {
+    "id": "work-12-02",
+    "german": "Urlaubsantrag",
+    "arabic": "طلب إجازة",
+    "article": "der",
+    "icon": "📝",
+    "world": "work"
+  },
+  {
+    "id": "work-12-03",
+    "german": "genehmigen",
+    "arabic": "يوافق على",
+    "article": null,
+    "icon": "✅",
+    "world": "work"
+  },
+  {
+    "id": "work-12-04",
+    "german": "Vertretung",
+    "arabic": "بديل",
+    "article": "die",
+    "icon": "👥",
+    "world": "work"
+  },
+  {
+    "id": "work-12-05",
+    "german": "ausgleichen",
+    "arabic": "يعوّض",
+    "article": null,
+    "icon": "⚖️",
+    "world": "work"
+  },
+  {
+    "id": "work-12-06",
+    "german": "Dienstplan",
+    "arabic": "جدول العمل",
+    "article": "der",
+    "icon": "🗓️",
+    "world": "work"
+  },
+  {
+    "id": "health-12-01",
+    "german": "Symptom",
+    "arabic": "عَرَض",
+    "article": "das",
+    "icon": "🩺",
+    "world": "health"
+  },
+  {
+    "id": "health-12-02",
+    "german": "Schwindel",
+    "arabic": "دوار",
+    "article": "der",
+    "icon": "😵‍💫",
+    "world": "health"
+  },
+  {
+    "id": "health-12-03",
+    "german": "Appetit",
+    "arabic": "شهية",
+    "article": "der",
+    "icon": "🍽️",
+    "world": "health"
+  },
+  {
+    "id": "health-12-04",
+    "german": "Erkältung",
+    "arabic": "نزلة برد",
+    "article": "die",
+    "icon": "🤧",
+    "world": "health"
+  },
+  {
+    "id": "health-12-05",
+    "german": "messen",
+    "arabic": "يقيس",
+    "article": null,
+    "icon": "🌡️",
+    "world": "health"
+  },
+  {
+    "id": "health-12-06",
+    "german": "anhaltend",
+    "arabic": "مستمر",
+    "article": null,
+    "icon": "⏳",
+    "world": "health"
+  },
+  {
+    "id": "home-13-01",
+    "german": "Haushalt",
+    "arabic": "شؤون المنزل",
+    "article": "der",
+    "icon": "🏠",
+    "world": "home"
+  },
+  {
+    "id": "home-13-02",
+    "german": "Putzplan",
+    "arabic": "جدول التنظيف",
+    "article": "der",
+    "icon": "🗓️",
+    "world": "home"
+  },
+  {
+    "id": "home-13-03",
+    "german": "aufteilen",
+    "arabic": "يقسّم",
+    "article": null,
+    "icon": "✂️",
+    "world": "home"
+  },
+  {
+    "id": "home-13-04",
+    "german": "Wocheneinkauf",
+    "arabic": "التسوّق الأسبوعي",
+    "article": "der",
+    "icon": "🛒",
+    "world": "home"
+  },
+  {
+    "id": "home-13-05",
+    "german": "Staubsauger",
+    "arabic": "مكنسة كهربائية",
+    "article": "der",
+    "icon": "🧹",
+    "world": "home"
+  },
+  {
+    "id": "home-13-06",
+    "german": "gemeinsam",
+    "arabic": "معاً",
+    "article": null,
+    "icon": "👨‍👩‍👧",
+    "world": "home"
+  },
+  {
+    "id": "market-13-01",
+    "german": "Bestellung",
+    "arabic": "طلبية",
+    "article": "die",
+    "icon": "📦",
+    "world": "market"
+  },
+  {
+    "id": "market-13-02",
+    "german": "Lieferung",
+    "arabic": "توصيل",
+    "article": "die",
+    "icon": "🚚",
+    "world": "market"
+  },
+  {
+    "id": "market-13-03",
+    "german": "Versandkosten",
+    "arabic": "تكاليف الشحن",
+    "article": "die",
+    "icon": "💶",
+    "world": "market"
+  },
+  {
+    "id": "market-13-04",
+    "german": "Retoure",
+    "arabic": "إرجاع",
+    "article": "die",
+    "icon": "↩️",
+    "world": "market"
+  },
+  {
+    "id": "market-13-05",
+    "german": "Konto",
+    "arabic": "حساب",
+    "article": "das",
+    "icon": "👤",
+    "world": "market"
+  },
+  {
+    "id": "market-13-06",
+    "german": "liefern",
+    "arabic": "يوصّل",
+    "article": null,
+    "icon": "📬",
+    "world": "market"
+  },
+  {
+    "id": "traffic-13-01",
+    "german": "Führerschein",
+    "arabic": "رخصة قيادة",
+    "article": "der",
+    "icon": "🪪",
+    "world": "traffic"
+  },
+  {
+    "id": "traffic-13-02",
+    "german": "Fahrschule",
+    "arabic": "مدرسة قيادة",
+    "article": "die",
+    "icon": "🚗",
+    "world": "traffic"
+  },
+  {
+    "id": "traffic-13-03",
+    "german": "Fahrstunde",
+    "arabic": "درس قيادة",
+    "article": "die",
+    "icon": "🕐",
+    "world": "traffic"
+  },
+  {
+    "id": "traffic-13-04",
+    "german": "Prüfung",
+    "arabic": "امتحان",
+    "article": "die",
+    "icon": "📝",
+    "world": "traffic"
+  },
+  {
+    "id": "traffic-13-05",
+    "german": "bestehen",
+    "arabic": "ينجح في",
+    "article": null,
+    "icon": "✅",
+    "world": "traffic"
+  },
+  {
+    "id": "traffic-13-06",
+    "german": "üben",
+    "arabic": "يتدرّب",
+    "article": null,
+    "icon": "🔁",
+    "world": "traffic"
+  },
+  {
+    "id": "work-13-01",
+    "german": "Anschreiben",
+    "arabic": "خطاب التقديم",
+    "article": "das",
+    "icon": "✉️",
+    "world": "work"
+  },
+  {
+    "id": "work-13-02",
+    "german": "Zeugnis",
+    "arabic": "شهادة",
+    "article": "das",
+    "icon": "📜",
+    "world": "work"
+  },
+  {
+    "id": "work-13-03",
+    "german": "Anforderung",
+    "arabic": "متطلب",
+    "article": "die",
+    "icon": "📋",
+    "world": "work"
+  },
+  {
+    "id": "work-13-04",
+    "german": "beifügen",
+    "arabic": "يُرفق",
+    "article": null,
+    "icon": "📎",
+    "world": "work"
+  },
+  {
+    "id": "work-13-05",
+    "german": "aussagekräftig",
+    "arabic": "معبّر",
+    "article": null,
+    "icon": "⭐",
+    "world": "work"
+  },
+  {
+    "id": "work-13-06",
+    "german": "Eignung",
+    "arabic": "ملاءمة",
+    "article": "die",
+    "icon": "✅",
+    "world": "work"
+  },
+  {
+    "id": "health-13-01",
+    "german": "Dosierung",
+    "arabic": "جرعة",
+    "article": "die",
+    "icon": "💊",
+    "world": "health"
+  },
+  {
+    "id": "health-13-02",
+    "german": "Packungsbeilage",
+    "arabic": "نشرة الدواء",
+    "article": "die",
+    "icon": "📄",
+    "world": "health"
+  },
+  {
+    "id": "health-13-03",
+    "german": "einnehmen",
+    "arabic": "يتناول",
+    "article": null,
+    "icon": "💧",
+    "world": "health"
+  },
+  {
+    "id": "health-13-04",
+    "german": "nüchtern",
+    "arabic": "على معدة فارغة",
+    "article": null,
+    "icon": "🌅",
+    "world": "health"
+  },
+  {
+    "id": "health-13-05",
+    "german": "Wirkung",
+    "arabic": "مفعول",
+    "article": "die",
+    "icon": "✨",
+    "world": "health"
+  },
+  {
+    "id": "health-13-06",
+    "german": "vergessen",
+    "arabic": "ينسى",
+    "article": null,
+    "icon": "🧠",
+    "world": "health"
   }
 ]

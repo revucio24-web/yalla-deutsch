@@ -6,7 +6,7 @@ import {
 } from './domain';
 
 describe('authored learning content', () => {
-  it('preserves all 35 existing missions and adds three new missions to every district', () => {
+  it('preserves all 50 existing missions and adds three B1 missions to every district', () => {
     const originalLessonIds = [
       'home-01', 'home-02', 'home-03', 'home-04', 'home-05',
       'market-01', 'market-02', 'market-03', 'market-04', 'market-05',
@@ -15,22 +15,25 @@ describe('authored learning content', () => {
       'health-01', 'health-02', 'health-03', 'health-04', 'health-05',
       'home-06', 'market-06', 'traffic-06', 'work-06', 'health-06',
       'home-07', 'market-07', 'traffic-07', 'work-07', 'health-07',
-    ];
-
-    expect(worlds).toHaveLength(5);
-    expect(lessons).toHaveLength(50);
-    expect(vocabulary).toHaveLength(300);
-    expect(new Set(vocabulary.map((word) => word.id)).size).toBe(300);
-    expect(new Set(lessons.map((lesson) => lesson.id)).size).toBe(50);
-    expect(lessons.slice(0, 35).map((lesson) => lesson.id)).toEqual(originalLessonIds);
-    expect(lessons.slice(35).map((lesson) => lesson.id)).toEqual([
       'home-08', 'market-08', 'traffic-08', 'work-08', 'health-08',
       'home-09', 'market-09', 'traffic-09', 'work-09', 'health-09',
       'home-10', 'market-10', 'traffic-10', 'work-10', 'health-10',
+    ];
+
+    expect(worlds).toHaveLength(5);
+    expect(lessons).toHaveLength(65);
+    expect(vocabulary).toHaveLength(390);
+    expect(new Set(vocabulary.map((word) => word.id)).size).toBe(390);
+    expect(new Set(lessons.map((lesson) => lesson.id)).size).toBe(65);
+    expect(lessons.slice(0, 50).map((lesson) => lesson.id)).toEqual(originalLessonIds);
+    expect(lessons.slice(50).map((lesson) => lesson.id)).toEqual([
+      'home-11', 'market-11', 'traffic-11', 'work-11', 'health-11',
+      'home-12', 'market-12', 'traffic-12', 'work-12', 'health-12',
+      'home-13', 'market-13', 'traffic-13', 'work-13', 'health-13',
     ]);
-    expect(lessons.map((lesson) => lesson.order)).toEqual(Array.from({ length: 50 }, (_, index) => index));
+    expect(lessons.map((lesson) => lesson.order)).toEqual(Array.from({ length: 65 }, (_, index) => index));
     for (const world of worlds) {
-      expect(lessons.filter((lesson) => lesson.world === world.id), world.id).toHaveLength(10);
+      expect(lessons.filter((lesson) => lesson.world === world.id), world.id).toHaveLength(13);
     }
     for (const lesson of lessons) {
       expect(lesson.wordIds).toHaveLength(6);
