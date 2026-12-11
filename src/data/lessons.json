@@ -666,15 +666,15 @@
       "work-03-06"
     ],
     "phrase": {
-      "german": "Der Termin ist am Montag.",
-      "arabic": "الموعد يوم الاثنين."
+      "german": "Der Geburtstag ist am Montag.",
+      "arabic": "عيد الميلاد يوم الاثنين."
     },
     "blank": {
       "sentence": "Der ___ ist am Montag.",
-      "answer": "Termin",
+      "answer": "Geburtstag",
       "options": [
         "Schicht",
-        "Termin",
+        "Geburtstag",
         "Pause"
       ]
     },
@@ -941,7 +941,7 @@
       "options": [
         "Medikament",
         "Tablette",
-        "Wasser"
+        "Salbe"
       ]
     },
     "dialogue": {

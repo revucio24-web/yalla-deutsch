@@ -158,7 +158,7 @@ Telefon|هاتف|das|☎️
 E-Mail|بريد إلكتروني|die|✉️
 """),
     ("work", "Zeit und Termine", "الوقت والمواعيد", """
-Termin|موعد|der|📅
+Geburtstag|عيد ميلاد|der|🎂
 Pause|استراحة|die|☕
 Schicht|وردية عمل|die|🕗
 Woche|أسبوع|die|🗓️
@@ -216,7 +216,7 @@ Müdigkeit|تعب|die|😴
     ("health", "In der Apotheke", "في الصيدلية", """
 Medikament|دواء|das|💊
 Tablette|حبّة دواء|die|💊
-Wasser|ماء|das|💧
+Salbe|مرهم|die|🧴
 Ruhe|راحة|die|🛏️
 Hilfe|مساعدة|die|🆘
 Notruf|اتصال طوارئ|der|☎️
@@ -289,7 +289,7 @@ rechts|يمين||➡️
 Feierabend|نهاية الدوام|der|🌇
 pünktlich|في الوقت المحدد||⏰
 anfangen|يبدأ||▶️
-Pause|استراحة|die|☕
+Kollege|زميل|der|👨‍💼
 fertig|منتهٍ||✅
 arbeiten|يعمل||💼
 """),
@@ -562,7 +562,7 @@ EXAMPLES = [
     ("Der Zug hat Verspätung.", "القطار متأخر.", "Der Zug hat ___.", "Verspätung", "Wann fährt der Zug?", "متى ينطلق القطار؟", "In zehn Minuten."),
     ("Ich arbeite im Büro.", "أعمل في المكتب.", "Ich arbeite im ___.", "Büro", "Wo arbeiten Sie?", "أين تعمل؟", "In einem Büro."),
     ("Ich schreibe eine E-Mail.", "أكتب بريداً إلكترونياً.", "Ich schreibe eine ___.", "E-Mail", "Ist der Computer frei?", "هل الحاسوب متاح؟", "Ja, bitte."),
-    ("Der Termin ist am Montag.", "الموعد يوم الاثنين.", "Der ___ ist am Montag.", "Termin", "Wann haben wir Pause?", "متى الاستراحة؟", "Um zwölf Uhr."),
+    ("Der Geburtstag ist am Montag.", "عيد الميلاد يوم الاثنين.", "Der ___ ist am Montag.", "Geburtstag", "Wann haben wir Pause?", "متى الاستراحة؟", "Um zwölf Uhr."),
     ("Ich habe einen Lebenslauf.", "لدي سيرة ذاتية.", "Ich habe einen ___.", "Lebenslauf", "Suchen Sie eine Stelle?", "هل تبحث عن وظيفة؟", "Ja, ich bewerbe mich."),
     ("Ich habe eine Frage zum Projekt.", "لدي سؤال عن المشروع.", "Ich habe eine ___ zum Projekt.", "Frage", "Haben Sie die Aufgabe verstanden?", "هل فهمت المهمة؟", "Ja, danke."),
     ("Mein Kopf tut weh.", "رأسي يؤلمني.", "Mein ___ tut weh.", "Kopf", "Wo tut es weh?", "أين يؤلمك؟", "Am Kopf."),
