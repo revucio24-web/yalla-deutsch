@@ -291,7 +291,10 @@ async function launchChromium(pageUrl: string, profileDir: string) {
 }
 
 describe('mobile system speech feedback', () => {
-  it('keeps the full bilingual no-voice message readable and above quiz answers at 320px', async () => {
+  // Cold-starts a Vite server plus real Chrome and waits a fixed 1,650 ms,
+  // so the 5 s default timeout is too tight on a slow CI runner (Chrome 151
+  // timed out here while Chrome 154 passed the same run).
+  it('keeps the full bilingual no-voice message readable and above quiz answers at 320px', { timeout: 30_000 }, async () => {
     const tempDir = mkdtempSync(join(tmpdir(), 'yalla-audio-feedback-browser-'));
     const server = await createServer({
       base: './',
