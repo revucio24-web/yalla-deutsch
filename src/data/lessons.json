@@ -445,7 +445,7 @@
       "sentence": "Der ___ ist dort.",
       "answer": "Bahnhof",
       "options": [
-        "Gleis",
+        "Bahnsteig",
         "Bahnhof",
         "Haltestelle"
       ]

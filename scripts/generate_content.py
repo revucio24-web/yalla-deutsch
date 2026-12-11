@@ -103,7 +103,7 @@ Quittung|إيصال|die|🧾
 """),
     ("traffic", "Verkehrsmittel", "وسائل النقل", """
 Bus|حافلة|der|🚌
-Bahn|قطار محلي|die|🚈
+Bahn|سكة الحديد|die|🚈
 Zug|قطار|der|🚆
 Fahrrad|دراجة|das|🚲
 Auto|سيارة|das|🚗
@@ -112,7 +112,7 @@ Taxi|سيارة أجرة|das|🚕
     ("traffic", "Am Bahnhof", "في المحطة", """
 Bahnhof|محطة القطار|der|🚉
 Haltestelle|موقف|die|🚏
-Gleis|رصيف القطار|das|🚆
+Bahnsteig|رصيف المحطة|der|🚉
 Straße|شارع|die|🛣️
 Kreuzung|تقاطع|die|➕
 Ampel|إشارة المرور|die|🚦
@@ -431,7 +431,7 @@ EXAMPLES = [
     ("Der Tisch steht im Zimmer.", "الطاولة في الغرفة.", "Der ___ steht im Zimmer.", "Tisch", "Wo ist das Bett?", "أين السرير؟", "Im Schlafzimmer."),
     ("Wir frühstücken am Morgen.", "نتناول الفطور صباحاً.", "Wir frühstücken am ___.", "Morgen", "Wie spät ist es?", "كم الساعة؟", "Es ist acht Uhr."),
     ("Ich möchte zwei Äpfel.", "أريد تفاحتين.", "Ich möchte zwei ___.", "Äpfel", "Was möchten Sie?", "ماذا تريد؟", "Zwei Äpfel, bitte."),
-    ("Die Tomate ist frisch.", "الطماطم طازجة.", "Die ___ ist frisch.", "Tomate", "Haben Sie Kartoffeln?", "هل لديكم بطاطا؟", "Ja, dort drüben."),
+    ("Die Tomate ist rund, rot und hat viele kleine Kerne.", "الطماطم مستديرة وحمراء وبها بذور صغيرة كثيرة.", "Die ___ ist frisch.", "Tomate", "Haben Sie Kartoffeln?", "هل لديكم بطاطا؟", "Ja, dort drüben."),
     ("Das Brot kostet drei Euro.", "الخبز يكلف ثلاثة يورو.", "Das ___ kostet drei Euro.", "Brot", "Was kostet das Brot?", "كم سعر الخبز؟", "Drei Euro."),
     ("Ich trinke ein Glas Wasser.", "أشرب كوب ماء.", "Ich trinke ein Glas ___.", "Wasser", "Möchten Sie etwas trinken?", "هل تريد شيئاً للشرب؟", "Ja, Wasser, bitte."),
     ("Wo ist die Kasse?", "أين صندوق الدفع؟", "Wo ist die ___?", "Kasse", "Brauchen Sie eine Tüte?", "هل تحتاج إلى كيس؟", "Ja, bitte."),
@@ -446,7 +446,7 @@ EXAMPLES = [
     ("Ich habe einen Lebenslauf.", "لدي سيرة ذاتية.", "Ich habe einen ___.", "Lebenslauf", "Suchen Sie eine Stelle?", "هل تبحث عن وظيفة؟", "Ja, ich bewerbe mich."),
     ("Ich habe eine Frage zum Projekt.", "لدي سؤال عن المشروع.", "Ich habe eine ___ zum Projekt.", "Frage", "Haben Sie die Aufgabe verstanden?", "هل فهمت المهمة؟", "Ja, danke."),
     ("Mein Kopf tut weh.", "رأسي يؤلمني.", "Mein ___ tut weh.", "Kopf", "Wo tut es weh?", "أين يؤلمك؟", "Am Kopf."),
-    ("Mein Bauch tut weh.", "بطني يؤلمني.", "Mein ___ tut weh.", "Bauch", "Wo haben Sie Schmerzen?", "أين تشعر بالألم؟", "Im Bauch."),
+    ("Nach dem Essen tut mir der Bauch weh.", "يؤلمني بطني بعد الأكل.", "Mein ___ tut weh.", "Bauch", "Wo haben Sie Schmerzen?", "أين تشعر بالألم؟", "Im Bauch."),
     ("Ich brauche einen Termin beim Arzt.", "أحتاج إلى موعد عند الطبيب.", "Ich brauche einen ___ beim Arzt.", "Termin", "Haben Sie einen Termin?", "هل لديك موعد؟", "Ja, um zehn Uhr."),
     ("Ich habe Fieber und Husten.", "لدي حمّى وسعال.", "Ich habe ___ und Husten.", "Fieber", "Was fehlt Ihnen?", "ما الذي تعاني منه؟", "Ich habe Fieber."),
     ("Ich brauche ein Medikament.", "أحتاج إلى دواء.", "Ich brauche ein ___.", "Medikament", "Brauchen Sie Hilfe?", "هل تحتاج إلى مساعدة؟", "Ja, bitte."),
@@ -457,7 +457,7 @@ EXAMPLES = [
     ("Die Untersuchung ist Teil der Behandlung.", "الفحص جزء من العلاج.", "Bitte bringen Sie Ihre ___ mit.", "Versicherungskarte", "Sind Sie gegen Penicillin allergisch?", "هل لديك حساسية من البنسلين؟", "Nein, ich bin nicht allergisch."),
     ("Ich lerne heute in der Schule.", "أتعلم اليوم في المدرسة.", "Ich lese ein ___.", "Buch", "Was liest du heute?", "ماذا تقرأ اليوم؟", "Ich lese ein Buch."),
     ("Ich bestelle eine Suppe und Reis.", "أطلب حساءً وأرزاً.", "Ich möchte eine ___, bitte.", "Suppe", "Was möchten Sie essen?", "ماذا تريد أن تأكل؟", "Eine Suppe mit Reis, bitte."),
-    ("Ich fahre langsam auf dem Radweg.", "أقود ببطء في مسار الدراجات.", "Ich fahre auf dem ___.", "Radweg", "Fährst du gern Rad?", "هل تحب ركوب الدراجة؟", "Ja, aber ich trage einen Helm."),
+    ("Ich fahre langsam auf dem Radweg.", "أركب الدراجة ببطء على مسار الدراجات.", "Ich fahre auf dem ___.", "Radweg", "Fährst du gern Rad?", "هل تحب ركوب الدراجة؟", "Ja, aber ich trage einen Helm."),
     ("Wir fangen pünktlich um acht Uhr an.", "نبدأ في الساعة الثامنة في الوقت المحدد.", "Um vier Uhr ist ___.", "Feierabend", "Wann fängst du heute an?", "متى تبدأ اليوم؟", "Ich fange um acht Uhr an."),
     ("Am Nachmittag spiele ich Fußball.", "ألعب كرة القدم بعد الظهر.", "Im Sommer gehe ich gern ___.", "schwimmen", "Was machst du gern?", "ماذا تحب أن تفعل؟", "Ich spiele gern Fußball."),
     ("Ich gieße die Blumen im Garten.", "أسقي الزهور في الحديقة.", "Die ___ steht im Garten.", "Blume", "Was machst du im Garten?", "ماذا تفعل في الحديقة؟", "Ich gieße die Blumen."),
@@ -480,7 +480,7 @@ EXAMPLES = [
 LEGACY_OPTION_OVERRIDES = {
     "home-06": {
         "blank": ["Familie", "Verbindung", "Behandlung"],
-        "dialogue": ["Sie kommt heute Abend.", "Sie fährt mit dem Kilo.", "Sie arbeitet im Rezept."],
+        "dialogue": ["Sie kommt heute Abend.", "Heute regnet es stark.", "Das Wasser ist kalt."],
     },
     "market-06": {
         "blank": ["Kilo", "Angebot", "Besuch"],
@@ -498,6 +498,39 @@ LEGACY_OPTION_OVERRIDES = {
         "blank": ["Rückfahrt", "Rückmeldung", "Versicherungskarte"],
         "dialogue": ["Nein, ich bin nicht allergisch.", "Ich möchte zwei Kilo.", "Bitte rufen Sie zurück."],
     },
+}
+
+# Hand-reviewed gap sentences that differ from the short EXAMPLES sentence.
+# The checked-in JSON is the source of truth; these overrides make the
+# generator reproduce it instead of silently reverting the corrections.
+BLANK_SENTENCE_OVERRIDES = {
+    "home-04": "Der ___ hat eine große Platte. Darauf stehen Lampe und Bücher.",
+    "market-02": "Die ___ ist rund, rot und hat viele kleine Kerne.",
+    "market-03": "Das ___ ist ein großer Laib, den ich in Scheiben schneide.",
+    "market-04": "Ich trinke ein Glas ___. Das Getränk ist klar und schmeckt nach nichts.",
+    "traffic-01": "Ich fahre mit dem ___. Er fährt auf der Straße und hält an Bushaltestellen.",
+    "traffic-06": "Muss ich in Köln in einen anderen Zug ___?",
+    "work-04": "Ich habe einen ___ mit meinem beruflichen Werdegang geschrieben.",
+    "work-05": "Ich möchte eine ___ zum Projekt stellen.",
+    "health-01": "Ich habe starke Kopfschmerzen. Mein ___ tut weh.",
+    "health-02": "Nach dem Essen tut mir der ___ weh.",
+    "home-07": "Ich lese ein ___ mit vielen Kapiteln und einer langen Geschichte.",
+    "market-07": "Ich möchte eine ___ essen, bitte.",
+}
+
+# Hand-reviewed blank options that the rotate() default would get wrong
+# (a distractor that also fits the gap, or an option from another mission).
+BLANK_OPTION_OVERRIDES = {
+    "health-01": ["Kopf", "Bauch", "Bein"],
+    "home-07": ["Buch", "Schule", "Stift"],
+    "traffic-02": ["Bahnsteig", "Bahnhof", "Haltestelle"],
+}
+
+# Explicitly accepted alternative answers, keyed by (lesson, part).
+ACCEPTED_ANSWERS = {
+    ("home-02", "blank"): ["Vorname"],
+    ("market-03", "dialogue"): ["Das kostet drei Euro."],
+    ("work-07", "phrase"): ["Wir fangen um acht Uhr pünktlich an."],
 }
 
 ILLUSTRATIONS = {
@@ -553,6 +586,7 @@ def build() -> None:
                 word["illustration"] = ILLUSTRATIONS[word_id]
             vocabulary.append(word)
         phrase, phrase_ar, blank_sentence, blank_answer, prompt, prompt_ar, reply = example
+        blank_sentence = BLANK_SENTENCE_OVERRIDES.get(lesson_id, blank_sentence)
         distractors = [row[0] for row in rows if row[0] != blank_answer]
         if len(distractors) < 2:
             raise ValueError(f"Mission {lesson_id} needs two words that differ from the gap answer")
@@ -560,18 +594,30 @@ def build() -> None:
         if len(wrong) < 2:
             raise ValueError(f"Mission {lesson_id} needs two wrong replies")
         overrides = LEGACY_OPTION_OVERRIDES.get(lesson_id)
-        blank_options = overrides["blank"] if overrides else rotate([blank_answer, *distractors[:2]], index)
+        if lesson_id in BLANK_OPTION_OVERRIDES:
+            blank_options = BLANK_OPTION_OVERRIDES[lesson_id]
+        elif overrides:
+            blank_options = overrides["blank"]
+        else:
+            blank_options = rotate([blank_answer, *distractors[:2]], index)
         dialogue_options = overrides["dialogue"] if overrides else rotate([reply, *wrong], index + 1)
         if len(set(blank_options)) != 3 or len(set(dialogue_options)) != 3:
             raise ValueError(f"Mission {lesson_id} produced duplicate answer options")
+        phrase_data: dict = {"german": phrase, "arabic": phrase_ar}
+        blank_data: dict = {"sentence": blank_sentence, "answer": blank_answer,
+                            "options": blank_options}
+        dialogue_data: dict = {"prompt": prompt, "promptAr": prompt_ar,
+                               "answer": reply, "options": dialogue_options}
+        for part, data in (("phrase", phrase_data), ("blank", blank_data), ("dialogue", dialogue_data)):
+            accepted = ACCEPTED_ANSWERS.get((lesson_id, part))
+            if accepted:
+                data["acceptedAnswers"] = accepted
         lessons.append({
             "id": lesson_id, "world": world, "order": index,
             "titleDe": title_de, "titleAr": title_ar, "wordIds": word_ids,
-            "phrase": {"german": phrase, "arabic": phrase_ar},
-            "blank": {"sentence": blank_sentence, "answer": blank_answer,
-                      "options": blank_options},
-            "dialogue": {"prompt": prompt, "promptAr": prompt_ar,
-                         "answer": reply, "options": dialogue_options},
+            "phrase": phrase_data,
+            "blank": blank_data,
+            "dialogue": dialogue_data,
         })
     if len(lesson_number_by_world) != len(WORLDS) or any(count != 10 for count in lesson_number_by_world.values()):
         raise ValueError("Expected ten missions for every world")
