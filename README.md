@@ -10,7 +10,10 @@ Keine Anmeldung, kein Backend, keine Tracking: der gesamte Lernfortschritt liegt
 
 ## Inhalt
 
-- **5 Stadtbereiche** mit **35 Missionen** und **210 Wörtern** auf A1/A2-Niveau
+- **5 Stadtbereiche** mit **65 Missionen** und **390 Wörtern**: Missionen 01–10 je Bereich
+  auf A1/A2-Niveau, Missionen 11–13 je Bereich auf B1-Niveau (längere, natürliche Sätze
+  mit Nebensätzen, Konjunktiv II und Perfekt). Die App hat kein eigenes Level-Feld für
+  Missionen – B1 ist an den Nummern 11–13 erkennbar.
 - **8 Aufgabentypen** in Missionen: choice, symbol, listen, match, build, blank, dialogue, basket
 - Ein zusätzliches, offlinefähiges **Wortpaare-Spiel** mit sechs deutsch-arabischen Paaren
 - Dialogtrainer mit **3 A1/A2-Alltagssituationen**: Café, Bäckerei und Supermarkt
