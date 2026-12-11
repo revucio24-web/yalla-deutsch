@@ -1337,5 +1337,575 @@
         "Gute Nacht."
       ]
     }
+  },
+  {
+    "id": "home-08",
+    "world": "home",
+    "order": 35,
+    "titleDe": "Im Garten",
+    "titleAr": "في الحديقة",
+    "wordIds": [
+      "home-08-01",
+      "home-08-02",
+      "home-08-03",
+      "home-08-04",
+      "home-08-05",
+      "home-08-06"
+    ],
+    "phrase": {
+      "german": "Ich gieße die Blumen im Garten.",
+      "arabic": "أسقي الزهور في الحديقة."
+    },
+    "blank": {
+      "sentence": "Die ___ steht im Garten.",
+      "answer": "Blume",
+      "options": [
+        "Baum",
+        "Blume",
+        "Garten"
+      ]
+    },
+    "dialogue": {
+      "prompt": "Was machst du im Garten?",
+      "promptAr": "ماذا تفعل في الحديقة؟",
+      "answer": "Ich gieße die Blumen.",
+      "options": [
+        "Ich gieße die Blumen.",
+        "Gute Nacht.",
+        "Das kostet drei Euro."
+      ]
+    }
+  },
+  {
+    "id": "market-08",
+    "world": "market",
+    "order": 36,
+    "titleDe": "Auf dem Wochenmarkt",
+    "titleAr": "في السوق الأسبوعي",
+    "wordIds": [
+      "market-08-01",
+      "market-08-02",
+      "market-08-03",
+      "market-08-04",
+      "market-08-05",
+      "market-08-06"
+    ],
+    "phrase": {
+      "german": "Ich kaufe frisches Gemüse auf dem Markt.",
+      "arabic": "أشتري خضاراً طازجة من السوق."
+    },
+    "blank": {
+      "sentence": "Der ___ verkauft frisches Gemüse.",
+      "answer": "Händler",
+      "options": [
+        "Händler",
+        "Markt",
+        "Stand"
+      ]
+    },
+    "dialogue": {
+      "prompt": "Ist das Gemüse frisch?",
+      "promptAr": "هل الخضار طازجة؟",
+      "answer": "Ja, alles ist frisch.",
+      "options": [
+        "Gute Nacht.",
+        "Das kostet drei Euro.",
+        "Ja, alles ist frisch."
+      ]
+    }
+  },
+  {
+    "id": "traffic-08",
+    "world": "traffic",
+    "order": 37,
+    "titleDe": "Im Taxi",
+    "titleAr": "في سيارة الأجرة",
+    "wordIds": [
+      "traffic-08-01",
+      "traffic-08-02",
+      "traffic-08-03",
+      "traffic-08-04",
+      "traffic-08-05",
+      "traffic-08-06"
+    ],
+    "phrase": {
+      "german": "Das Taxi fährt mich zum Bahnhof.",
+      "arabic": "سيارة الأجرة تأخذني إلى المحطة."
+    },
+    "blank": {
+      "sentence": "Der ___ wartet vor dem Haus.",
+      "answer": "Taxifahrer",
+      "options": [
+        "Fahrt",
+        "Ziel",
+        "Taxifahrer"
+      ]
+    },
+    "dialogue": {
+      "prompt": "Wohin fahren Sie?",
+      "promptAr": "إلى أين تذهب؟",
+      "answer": "Zum Bahnhof, bitte.",
+      "options": [
+        "Das kostet drei Euro.",
+        "Zum Bahnhof, bitte.",
+        "Gute Nacht."
+      ]
+    }
+  },
+  {
+    "id": "work-08",
+    "world": "work",
+    "order": 38,
+    "titleDe": "Bewerbungsgespräch",
+    "titleAr": "مقابلة العمل",
+    "wordIds": [
+      "work-08-01",
+      "work-08-02",
+      "work-08-03",
+      "work-08-04",
+      "work-08-05",
+      "work-08-06"
+    ],
+    "phrase": {
+      "german": "Ich habe viel Erfahrung im Team.",
+      "arabic": "لدي خبرة كبيرة في الفريق."
+    },
+    "blank": {
+      "sentence": "Das ___ ist sehr gut.",
+      "answer": "Gehalt",
+      "options": [
+        "Team",
+        "Gehalt",
+        "Erfahrung"
+      ]
+    },
+    "dialogue": {
+      "prompt": "Haben Sie Erfahrung?",
+      "promptAr": "هل لديك خبرة؟",
+      "answer": "Ja, fünf Jahre.",
+      "options": [
+        "Ja, fünf Jahre.",
+        "Gute Nacht.",
+        "Das kostet drei Euro."
+      ]
+    }
+  },
+  {
+    "id": "health-08",
+    "world": "health",
+    "order": 39,
+    "titleDe": "Beim Zahnarzt",
+    "titleAr": "عند طبيب الأسنان",
+    "wordIds": [
+      "health-08-01",
+      "health-08-02",
+      "health-08-03",
+      "health-08-04",
+      "health-08-05",
+      "health-08-06"
+    ],
+    "phrase": {
+      "german": "Ich putze meine Zähne jeden Tag.",
+      "arabic": "أنظّف أسناني كل يوم."
+    },
+    "blank": {
+      "sentence": "Der ___ tut weh.",
+      "answer": "Zahn",
+      "options": [
+        "Zahn",
+        "Zahnarzt",
+        "Zahnschmerzen"
+      ]
+    },
+    "dialogue": {
+      "prompt": "Tut der Zahn weh?",
+      "promptAr": "هل يؤلمك السن؟",
+      "answer": "Ja, seit gestern.",
+      "options": [
+        "Gute Nacht.",
+        "Das kostet drei Euro.",
+        "Ja, seit gestern."
+      ]
+    }
+  },
+  {
+    "id": "home-09",
+    "world": "home",
+    "order": 40,
+    "titleDe": "Kochen in der Küche",
+    "titleAr": "الطبخ في المطبخ",
+    "wordIds": [
+      "home-09-01",
+      "home-09-02",
+      "home-09-03",
+      "home-09-04",
+      "home-09-05",
+      "home-09-06"
+    ],
+    "phrase": {
+      "german": "Ich koche heute in der Küche.",
+      "arabic": "أطبخ اليوم في المطبخ."
+    },
+    "blank": {
+      "sentence": "Das Essen ist ___.",
+      "answer": "lecker",
+      "options": [
+        "Küche",
+        "Herd",
+        "lecker"
+      ]
+    },
+    "dialogue": {
+      "prompt": "Kochst du gern?",
+      "promptAr": "هل تحب الطبخ؟",
+      "answer": "Ja, ich koche gern.",
+      "options": [
+        "Das kostet drei Euro.",
+        "Ja, ich koche gern.",
+        "Gute Nacht."
+      ]
+    }
+  },
+  {
+    "id": "market-09",
+    "world": "market",
+    "order": 41,
+    "titleDe": "Kleidung kaufen",
+    "titleAr": "شراء الملابس",
+    "wordIds": [
+      "market-09-01",
+      "market-09-02",
+      "market-09-03",
+      "market-09-04",
+      "market-09-05",
+      "market-09-06"
+    ],
+    "phrase": {
+      "german": "Ich kaufe eine neue Jacke.",
+      "arabic": "أشتري سترة جديدة."
+    },
+    "blank": {
+      "sentence": "Die ___ passt gut.",
+      "answer": "Jacke",
+      "options": [
+        "Hemd",
+        "Jacke",
+        "Hose"
+      ]
+    },
+    "dialogue": {
+      "prompt": "Welche Größe haben Sie?",
+      "promptAr": "ما مقاسك؟",
+      "answer": "Ich habe Größe M.",
+      "options": [
+        "Ich habe Größe M.",
+        "Gute Nacht.",
+        "Das kostet drei Euro."
+      ]
+    }
+  },
+  {
+    "id": "traffic-09",
+    "world": "traffic",
+    "order": 42,
+    "titleDe": "Zu Fuß in der Stadt",
+    "titleAr": "المشي في المدينة",
+    "wordIds": [
+      "traffic-09-01",
+      "traffic-09-02",
+      "traffic-09-03",
+      "traffic-09-04",
+      "traffic-09-05",
+      "traffic-09-06"
+    ],
+    "phrase": {
+      "german": "Wir gehen zu Fuß in die Stadt.",
+      "arabic": "نذهب مشياً إلى المدينة."
+    },
+    "blank": {
+      "sentence": "Bitte ___ Sie die Straße vorsichtig.",
+      "answer": "überqueren",
+      "options": [
+        "überqueren",
+        "Fußgänger",
+        "Zebrastreifen"
+      ]
+    },
+    "dialogue": {
+      "prompt": "Gehen wir zu Fuß?",
+      "promptAr": "هل نذهب مشياً؟",
+      "answer": "Ja, die Stadt ist nah.",
+      "options": [
+        "Gute Nacht.",
+        "Das kostet drei Euro.",
+        "Ja, die Stadt ist nah."
+      ]
+    }
+  },
+  {
+    "id": "work-09",
+    "world": "work",
+    "order": 43,
+    "titleDe": "Im Meeting",
+    "titleAr": "في الاجتماع",
+    "wordIds": [
+      "work-09-01",
+      "work-09-02",
+      "work-09-03",
+      "work-09-04",
+      "work-09-05",
+      "work-09-06"
+    ],
+    "phrase": {
+      "german": "Wir diskutieren den Vorschlag im Meeting.",
+      "arabic": "نناقش الاقتراح في الاجتماع."
+    },
+    "blank": {
+      "sentence": "Das ___ ist gut.",
+      "answer": "Ergebnis",
+      "options": [
+        "Meeting",
+        "Tagesordnung",
+        "Ergebnis"
+      ]
+    },
+    "dialogue": {
+      "prompt": "Stimmen Sie dem Vorschlag zu?",
+      "promptAr": "هل توافق على الاقتراح؟",
+      "answer": "Ja, ich stimme zu.",
+      "options": [
+        "Das kostet drei Euro.",
+        "Ja, ich stimme zu.",
+        "Gute Nacht."
+      ]
+    }
+  },
+  {
+    "id": "health-09",
+    "world": "health",
+    "order": 44,
+    "titleDe": "Krank sein",
+    "titleAr": "المرض",
+    "wordIds": [
+      "health-09-01",
+      "health-09-02",
+      "health-09-03",
+      "health-09-04",
+      "health-09-05",
+      "health-09-06"
+    ],
+    "phrase": {
+      "german": "Ich bin krank und bleibe im Bett.",
+      "arabic": "أنا مريض وأبقى في السرير."
+    },
+    "blank": {
+      "sentence": "Mir geht es heute ___.",
+      "answer": "besser",
+      "options": [
+        "Decke",
+        "besser",
+        "krank"
+      ]
+    },
+    "dialogue": {
+      "prompt": "Geht es dir besser?",
+      "promptAr": "هل تشعر بتحسّن؟",
+      "answer": "Ja, viel besser, danke.",
+      "options": [
+        "Ja, viel besser, danke.",
+        "Gute Nacht.",
+        "Das kostet drei Euro."
+      ]
+    }
+  },
+  {
+    "id": "home-10",
+    "world": "home",
+    "order": 45,
+    "titleDe": "Sauber machen",
+    "titleAr": "التنظيف",
+    "wordIds": [
+      "home-10-01",
+      "home-10-02",
+      "home-10-03",
+      "home-10-04",
+      "home-10-05",
+      "home-10-06"
+    ],
+    "phrase": {
+      "german": "Ich putze heute die Wohnung.",
+      "arabic": "أنظّف الشقة اليوم."
+    },
+    "blank": {
+      "sentence": "Die Wohnung ist ___.",
+      "answer": "sauber",
+      "options": [
+        "sauber",
+        "putzen",
+        "Besen"
+      ]
+    },
+    "dialogue": {
+      "prompt": "Hilfst du mir beim Putzen?",
+      "promptAr": "هل تساعدني في التنظيف؟",
+      "answer": "Ja, ich putze gern.",
+      "options": [
+        "Gute Nacht.",
+        "Das kostet drei Euro.",
+        "Ja, ich putze gern."
+      ]
+    }
+  },
+  {
+    "id": "market-10",
+    "world": "market",
+    "order": 46,
+    "titleDe": "Im Café",
+    "titleAr": "في المقهى",
+    "wordIds": [
+      "market-10-01",
+      "market-10-02",
+      "market-10-03",
+      "market-10-04",
+      "market-10-05",
+      "market-10-06"
+    ],
+    "phrase": {
+      "german": "Wir sitzen im Café und trinken Kaffee.",
+      "arabic": "نجلس في المقهى ونشرب القهوة."
+    },
+    "blank": {
+      "sentence": "Das Café ist sehr ___.",
+      "answer": "gemütlich",
+      "options": [
+        "Café",
+        "Torte",
+        "gemütlich"
+      ]
+    },
+    "dialogue": {
+      "prompt": "Was trinken Sie?",
+      "promptAr": "ماذا تشرب؟",
+      "answer": "Einen Kaffee, bitte.",
+      "options": [
+        "Das kostet drei Euro.",
+        "Einen Kaffee, bitte.",
+        "Gute Nacht."
+      ]
+    }
+  },
+  {
+    "id": "traffic-10",
+    "world": "traffic",
+    "order": 47,
+    "titleDe": "Am Flughafen",
+    "titleAr": "في المطار",
+    "wordIds": [
+      "traffic-10-01",
+      "traffic-10-02",
+      "traffic-10-03",
+      "traffic-10-04",
+      "traffic-10-05",
+      "traffic-10-06"
+    ],
+    "phrase": {
+      "german": "Mein Flug geht um zehn Uhr.",
+      "arabic": "رحلتي الجوية تغادر في الساعة العاشرة."
+    },
+    "blank": {
+      "sentence": "Der ___ ist um zehn Uhr.",
+      "answer": "Abflug",
+      "options": [
+        "Flug",
+        "Abflug",
+        "Flughafen"
+      ]
+    },
+    "dialogue": {
+      "prompt": "Haben Sie Ihren Pass?",
+      "promptAr": "هل لديك جواز سفرك؟",
+      "answer": "Ja, hier ist mein Pass.",
+      "options": [
+        "Ja, hier ist mein Pass.",
+        "Gute Nacht.",
+        "Das kostet drei Euro."
+      ]
+    }
+  },
+  {
+    "id": "work-10",
+    "world": "work",
+    "order": 48,
+    "titleDe": "Urlaub und Feiertage",
+    "titleAr": "العطلة والأعياد",
+    "wordIds": [
+      "work-10-01",
+      "work-10-02",
+      "work-10-03",
+      "work-10-04",
+      "work-10-05",
+      "work-10-06"
+    ],
+    "phrase": {
+      "german": "Im Urlaub reisen wir ans Meer.",
+      "arabic": "في الإجازة نسافر إلى البحر."
+    },
+    "blank": {
+      "sentence": "Ich habe im Sommer ___.",
+      "answer": "Urlaub",
+      "options": [
+        "Urlaub",
+        "Feiertag",
+        "frei"
+      ]
+    },
+    "dialogue": {
+      "prompt": "Wann haben Sie Urlaub?",
+      "promptAr": "متى إجازتك؟",
+      "answer": "Im Juli, zwei Wochen.",
+      "options": [
+        "Gute Nacht.",
+        "Das kostet drei Euro.",
+        "Im Juli, zwei Wochen."
+      ]
+    }
+  },
+  {
+    "id": "health-10",
+    "world": "health",
+    "order": 49,
+    "titleDe": "Im Notfall",
+    "titleAr": "في حالة الطوارئ",
+    "wordIds": [
+      "health-10-01",
+      "health-10-02",
+      "health-10-03",
+      "health-10-04",
+      "health-10-05",
+      "health-10-06"
+    ],
+    "phrase": {
+      "german": "Rufen Sie schnell einen Krankenwagen!",
+      "arabic": "اتصل بسيارة إسعاف بسرعة!"
+    },
+    "blank": {
+      "sentence": "Das ist ein ___.",
+      "answer": "Notfall",
+      "options": [
+        "Krankenwagen",
+        "Krankenhaus",
+        "Notfall"
+      ]
+    },
+    "dialogue": {
+      "prompt": "Was ist passiert?",
+      "promptAr": "ماذا حدث؟",
+      "answer": "Ein Unfall auf der Straße.",
+      "options": [
+        "Das kostet drei Euro.",
+        "Ein Unfall auf der Straße.",
+        "Gute Nacht."
+      ]
+    }
   }
 ]
