@@ -49,7 +49,7 @@ function MemoryRoundView({ round, onPairFound, onNewRound }: {
 
   return <section className="page memory-game-page">
     <div className="page-heading">
-      <span className="eyebrow" lang="de" dir="ltr">KLEINES WORTSPIEL · A1–A2</span>
+      <span className="eyebrow" lang="de" dir="ltr">KLEINES WORTSPIEL · A1–B1</span>
       <h1 lang="ar" dir="rtl">لعبة الأزواج</h1>
       <p lang="de" dir="ltr">Drehe zwei Karten um und finde passende Wörter.</p>
     </div>

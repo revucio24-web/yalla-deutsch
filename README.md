@@ -16,7 +16,7 @@ Keine Anmeldung, kein Backend, keine Tracking: der gesamte Lernfortschritt liegt
   Missionen – B1 ist an den Nummern 11–13 erkennbar.
 - **8 Aufgabentypen** in Missionen: choice, symbol, listen, match, build, blank, dialogue, basket
 - Ein zusätzliches, offlinefähiges **Wortpaare-Spiel** mit sechs deutsch-arabischen Paaren
-- Dialogtrainer mit **3 A1/A2-Alltagssituationen**: Café, Bäckerei und Supermarkt
+- Dialogtrainer mit **7 A1/A2/B1-Alltagssituationen**: Café, Bäckerei, Supermarkt, Bahnhof, Reklamation, Arzttermin und Krankmeldung
 - Gesprächsoptionen mit arabischen Übersetzungen, Gerätestimme, Punkten und lokalem Bestwert
 - Level, XP, Sterne, Word-Mastery (1–5) und eine fälligkeitsbasierte Wiederholungsliste
 - Arabische Oberfläche (RTL) mit deutschen Sprachhinweisen

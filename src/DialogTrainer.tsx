@@ -191,7 +191,7 @@ export default function DialogTrainer({ hints, sound, progress, onRecordAttempt 
 
   return <div className="page dialog-page">
     <div className="page-heading">
-      <span className="eyebrow" lang="de">SPRECHEN · A1–A2</span>
+      <span className="eyebrow" lang="de">SPRECHEN · A1–B1</span>
       <h1 lang="ar">تدرّب على الحوار</h1>
       <p lang="ar">اختر محادثة قصيرة، واستمع إلى الكلمات، ثم اختر الإجابة المناسبة للموقف. نتعلّم معاً خطوةً خطوة!</p>
     </div>
